@@ -249,6 +249,6 @@ After fifteen years in education, development and humanitarian work, I’ve had 
 
 ---
 
-Sayyaleh, S. (2026, 23 December). Beyond 429 — Field Observations and Sector Case Studies. v4. https://github.com/saddamsayyaleh/beyond-429/blob/main/field-studies/README.md · Zenodo DOI reserved: 10.5281/zenodo.25578824 (not yet active).
+Sayyaleh, S. (2026, 23 December). Beyond 429 — Field Observations and Sector Case Studies. v4. https://doi.org/10.5281/zenodo.25578824
 
 Original text © 2026 Saddam Sayyaleh, under CC BY 4.0. Credit the author, link to the source and licence, and indicate any changes. Third-party material, logos and trademarks are excluded. Reuse does not imply endorsement. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

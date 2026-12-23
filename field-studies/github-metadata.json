@@ -1,5 +1,5 @@
 {
-  "status": "GitHub edition; Zenodo draft DOI reserved; activation pending",
+  "status": "Published on GitHub and Zenodo",
   "prepared_on": "2026-12-23",
   "version": "v4",
   "title": "Beyond 429 — Field Observations and Sector Case Studies",
@@ -35,8 +35,8 @@
     "ar"
   ],
   "preferred_citation": {
-    "en": "Sayyaleh, S. (2026, 23 December). Beyond 429 — Field Observations and Sector Case Studies. v4. https://github.com/saddamsayyaleh/beyond-429/blob/main/field-studies/README.md",
-    "ar": "سياله، صدام. (23 كانون الأول 2026). ما بعد 429 — ملاحظات ميدانية ودراسات حالة في أربعة قطاعات. الإصدار الرابع (v4). ⁦https://github.com/saddamsayyaleh/beyond-429/blob/main/field-studies/README.md⁩"
+    "en": "Sayyaleh, S. (2026, 23 December). Beyond 429 — Field Observations and Sector Case Studies. v4. https://doi.org/10.5281/zenodo.25578824",
+    "ar": "سياله، صدام. (23 كانون الأول 2026). ما بعد 429 — ملاحظات ميدانية ودراسات حالة في أربعة قطاعات. الإصدار الرابع (v4). ⁦https://doi.org/10.5281/zenodo.25578824⁩"
   },
   "source_links": [
     {
@@ -297,8 +297,8 @@
   "related_work": "Beyond-429-Manifesto.pdf",
   "series": "Beyond 429 — Living Standard · v4",
   "doi": "10.5281/zenodo.25578824",
-  "doi_status": "reserved by Zenodo — not yet registered",
-  "zenodo_record_url": null,
+  "doi_status": "Verified on published Zenodo record, 2026-12-23",
+  "zenodo_record_url": "https://zenodo.org/records/25578824",
   "github_url": "https://github.com/saddamsayyaleh/beyond-429/blob/main/field-studies/README.md",
   "licence": {
     "identifier": "CC-BY-4.0",
@@ -306,5 +306,6 @@
     "scope": "Original text © 2026 Saddam Sayyaleh, under CC BY 4.0. Credit the author, link to the source and licence, and indicate any changes. Third-party material, logos and trademarks are excluded. Reuse does not imply endorsement.",
     "scope_ar": "حقوق النص الأصلي © 2026 صدام سياله، وفق رخصة نَسب المُصنَّف 4.0 دولي. اذكر اسم المؤلّف وأضف رابطَي المصدر والرخصة وبيّن ما عدّلته. لا يشمل الترخيص أعمال الغير أو الشعارات أو العلامات التجارية، ولا يعني إعادة الاستخدام تأييد المؤلّف."
   },
-  "zenodo_draft_id": "25578824"
+  "zenodo_publication_date": "2026-12-23",
+  "github_publication_date": "2026-12-23"
 }
