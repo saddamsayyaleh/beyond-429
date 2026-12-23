@@ -5,14 +5,18 @@
 
 Two independently authored bilingual publications. Saddam Sayyaleh is the sole author; The Impact Connector and I Learn are not owners or sponsors of Beyond 429.
 
-| Publication | Read online | PDF | DOI |
+| Publication | Read online | PDF | Reserved Zenodo DOI |
 |---|---|---|---|
-| [Field Evidence & Accountability Standard (429 → 200 HUMAN)](manifesto/README.md) | [English](manifesto/Text.en.md) · [العربية](manifesto/Text.ar.md) | [EN / AR](Beyond-429-Manifesto.pdf) | [10.5281/zenodo.25578802](https://doi.org/10.5281/zenodo.25578802) |
-| [Field Observations and Sector Case Studies](field-studies/README.md) | [English](field-studies/Text.en.md) · [العربية](field-studies/Text.ar.md) | [EN / AR](Beyond-429-Field-Observations-and-Sector-Case-Studies.pdf) | [10.5281/zenodo.25578824](https://doi.org/10.5281/zenodo.25578824) |
+| [Field Evidence & Accountability Standard (429 → 200 HUMAN)](manifesto/README.md) | [English](manifesto/Text.en.md) · [العربية](manifesto/Text.ar.md) | [EN / AR](Beyond-429-Manifesto.pdf) | `10.5281/zenodo.25578802` |
+| [Field Observations and Sector Case Studies](field-studies/README.md) | [English](field-studies/Text.en.md) · [العربية](field-studies/Text.ar.md) | [EN / AR](Beyond-429-Field-Observations-and-Sector-Case-Studies.pdf) | `10.5281/zenodo.25578824` |
+
+Zenodo has reserved two distinct DOIs; neither is active until the corresponding record is published. Cite the readable GitHub editions in the meantime.
 
 Separate citation files: [Manifesto](manifesto/CITATION.cff) · [Field study](field-studies/CITATION.cff).
 
 ## ما بعد 429
+
+حُجز معرّف رقمي مستقلّ لكلّ عمل على Zenodo. لم يُفعّل أيّ منهما بعد؛ يمكن الاستشهاد بنسخة GitHub الآن.
 
 عملان مستقلّان لصدام سياله، باللغتين العربية والإنجليزية. الموقع الشخصي للمؤلّف هو المرجع الأساسي. «أثر مشترك» و«أنا أتعلم» ليسا مالكَي المبادرة ولا الجهة الراعية لها.
 

@@ -1,0 +1,310 @@
+{
+  "status": "GitHub edition; Zenodo draft DOI reserved; activation pending",
+  "prepared_on": "2026-12-23",
+  "version": "v4",
+  "title": "Beyond 429 — Field Observations and Sector Case Studies",
+  "title_ar": "ما بعد 429 — ملاحظات ميدانية ودراسات حالة في أربعة قطاعات",
+  "author": "Saddam Sayyaleh",
+  "author_ar": "صدام سياله",
+  "canonical_site": "https://saddamsayyaleh.com/",
+  "canonical_work_urls": {
+    "en": null,
+    "ar": null
+  },
+  "publication_date": "2026-12-23",
+  "file": "Beyond-429-Field-Observations-and-Sector-Case-Studies.pdf",
+  "sha256": "f6503a21471a4c6e5fcbdeae1f0830a64b6d58de4d5b3a79f28c8906b2f315c1",
+  "abstract": {
+    "en": "A firsthand account of learning, work and digital exclusion in Jordan alongside global industry research and four sector cases. Saddam Sayyaleh asks what happened when access failed, who could finish in time and who paid to try again. Published evidence and proposed changes are distinguished throughout.",
+    "ar": "يكتب صدام سياله من تجربته في الأردن عن التعلّم والعمل والعوائق التي تحول دون استخدام التكنولوجيا. يقرأ أبحاث الشركات العالمية ويتناول أربع حالات قطاعية. مَن استطاع إكمال ما يحتاج إليه في وقته، ومَن دفع ثمن المحاولة الثانية؟ يميّز بين ما عايشه وما نُشر من أبحاث وما يقترحه للتغيير."
+  },
+  "keywords": [
+    "Beyond 429",
+    "meaningful digital access",
+    "AI adoption",
+    "mobile affordability",
+    "service continuity",
+    "humanitarian funding",
+    "Jordan",
+    "ما بعد 429",
+    "كلفة الاتصال",
+    "استمرار الخدمة"
+  ],
+  "languages": [
+    "en",
+    "ar"
+  ],
+  "preferred_citation": {
+    "en": "Sayyaleh, S. (2026, 23 December). Beyond 429 — Field Observations and Sector Case Studies. v4. https://github.com/saddamsayyaleh/beyond-429/blob/main/field-studies/README.md",
+    "ar": "سياله، صدام. (23 كانون الأول 2026). ما بعد 429 — ملاحظات ميدانية ودراسات حالة في أربعة قطاعات. الإصدار الرابع (v4). ⁦https://github.com/saddamsayyaleh/beyond-429/blob/main/field-studies/README.md⁩"
+  },
+  "source_links": [
+    {
+      "source": "https://jordantimes.com/news/local/public-challenged-develop-tech-based-ideas-early-literacy-learning",
+      "anchor_text": [
+        "The Jordan Times   ·   Hacking Literacy, 6 May 2018",
+        "جوردان تايمز   ·   تحدّي القراءة، 6 أيار 2018"
+      ]
+    },
+    {
+      "source": "https://jordantimes.com/news/local/%E2%80%98ilearn%E2%80%99-initiative-helps-families-need-go-digital",
+      "anchor_text": [
+        "Remote learning, 30 April 2020",
+        "The Jordan Times   ·   Families and remote education, 30 April 2020",
+        "التعلّم عن بُعد، 30 نيسان 2020",
+        "جوردان تايمز   ·   تجربة الأُسر مع التعليم عن بُعد، 30 نيسان 2020"
+      ]
+    },
+    {
+      "source": "https://www.un.org/en/counterterrorism/hlc/assets/pdf/side-events.pdf#page=3",
+      "anchor_text": [
+        "UN Headquarters, 29 June 2018   ·   Programme, p. 3",
+        "الأمم المتحدة، 29 حزيران 2018   ·   البرنامج، ص 3"
+      ]
+    },
+    {
+      "source": "https://www.un.org/counterterrorism/sites/default/files/report_unhlc_final_web.pdf#page=32",
+      "anchor_text": [
+        "Conference report, p. 30",
+        "تقرير المؤتمر، ص 30"
+      ]
+    },
+    {
+      "source": "https://www.youtube.com/watch?v=Id4RPeA9Pm0&t=59s",
+      "anchor_text": [
+        "I Learn Jordan   ·   My recorded remarks, 0:59, 2:26 and 4:49",
+        "تسجيل «أنا أتعلّم»   ·   مداخلتي عند 0:59 و2:26 و4:49"
+      ]
+    },
+    {
+      "source": "https://blogs.microsoft.com/on-the-issues/2026/09/21/the-continued-state-of-global-ai-diffusion-in-2026/",
+      "anchor_text": [
+        "Microsoft   ·   21 September 2026",
+        "⁦Microsoft⁩   ·   21 أيلول 2026"
+      ]
+    },
+    {
+      "source": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/09/Microsoft-AI-Diffusion-Report-2026-Q2.pdf#page=5",
+      "anchor_text": [
+        "Global AI Diffusion, Q2 2026, pp. 5–6",
+        "تقرير الانتشار العالمي، الربع الثاني 2026، ص 5–6"
+      ]
+    },
+    {
+      "source": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "anchor_text": [
+        "Anthropic   ·   Economic Index, 15 December 2026",
+        "المؤشّر الاقتصادي لشركة ⁦Anthropic⁩   ·   15 كانون الأول 2026"
+      ]
+    },
+    {
+      "source": "https://www-cdn.anthropic.com/096d94c1a91c6480806d8f24b2344c7e2a4bc666.pdf#page=21",
+      "anchor_text": [
+        "15 January 2026, p. 21",
+        "15 كانون الثاني 2026، ص 21"
+      ]
+    },
+    {
+      "source": "https://openai.com/index/pbc-impact-report-2026/",
+      "anchor_text": [
+        "OpenAI   ·   Public Benefit Impact Report 2026",
+        "⁦OpenAI⁩   ·   تقرير الأثر في المنفعة العامة 2026"
+      ]
+    },
+    {
+      "source": "https://documents1.worldbank.org/curated/en/099548105192529324/pdf/IDU-c09f40d8-9ff8-42dc-b315-591157499be7.pdf",
+      "anchor_text": [
+        "World Bank   ·   From Chalkboards to Chatbots, Working Paper 11125, 2025",
+        "البنك الدولي   ·   تجربة التعليم في نيجيريا، ورقة العمل 11125، عام 2025"
+      ]
+    },
+    {
+      "source": "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
+      "anchor_text": [
+        "OpenAI   ·   ChatGPT free tier",
+        "⁦OpenAI⁩   ·   الحساب المجاني"
+      ]
+    },
+    {
+      "source": "https://docs.x.ai/developers/rate-limits",
+      "anchor_text": [
+        "xAI   ·   Grok API rate limits, both consulted 23 Dec 2026",
+        "⁦xAI⁩   ·   حدود طلبات ⁦Grok⁩ للمطوّرين، اطّلعت عليهما في 23 كانون الأول 2026"
+      ]
+    },
+    {
+      "source": "https://www.rfc-editor.org/rfc/rfc6585.html#section-4",
+      "anchor_text": [
+        "HTTP response codes   ·   429, RFC 6585 §4",
+        "معاني رموز الاستجابة   ·   الرمز 429، الوثيقة 6585"
+      ]
+    },
+    {
+      "source": "https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3.1",
+      "anchor_text": [
+        "200 OK, RFC 9110 §15.3.1",
+        "الرمز 200، الوثيقة 9110"
+      ]
+    },
+    {
+      "source": "https://gage.odi.org/wp-content/uploads/2022/01/Tackling-digital-exclusion-among-disadvantaged-adolescents-in-Jordan_final-3.pdf#page=17",
+      "anchor_text": [
+        "GAGE   ·   Tackling digital exclusion among disadvantaged adolescents in Jordan, 2022, p. 13",
+        "دراسة الإقصاء الرقمي بين اليافعين في الأردن   ·   2022، ص 13"
+      ]
+    },
+    {
+      "source": "https://www.gsma.com/somic/wp-content/uploads/2025/09/The-State-of-Mobile-Internet-Connectivity-2025-Overview-Report.pdf#page=29",
+      "anchor_text": [
+        "GSMA   ·   Mobile connectivity, 2025, p. 29",
+        "تقرير رابطة مشغّلي الهواتف، 2025"
+      ]
+    },
+    {
+      "source": "https://www.itu.int/itu-d/reports/statistics/2026/10/13/ff26-affordability-of-ict-services/",
+      "anchor_text": [
+        "ITU   ·   Affordability of ICT services, 2026",
+        "الاتحاد الدولي للاتصالات، كلفة الخدمات، 2026"
+      ]
+    },
+    {
+      "source": "https://www.gsma.com/somic/barriers-to-mobile-internet-adoption-and-use/",
+      "anchor_text": [
+        "GSMA   ·   Barriers to adoption and use, 2025",
+        "⁦GSMA⁩   ·   عوائق استخدام الإنترنت، 2025"
+      ]
+    },
+    {
+      "source": "https://www.gsma.com/somic/",
+      "anchor_text": [
+        "State of Mobile Internet Connectivity 2026",
+        "حالة الاتصال بالإنترنت عبر الهاتف، 2026"
+      ]
+    },
+    {
+      "source": "https://www.itu.int/hub/2024/07/giga-connecting-schools-to-the-internet/",
+      "anchor_text": [
+        "ITU   ·   Giga and school connectivity, 2024",
+        "الاتحاد الدولي للاتصالات   ·   ⁦Giga⁩، 2024"
+      ]
+    },
+    {
+      "source": "https://foundation.vodafone.com/focus-areas/digital-skills-and-inclusion/instant-network-schools",
+      "anchor_text": [
+        "Vodafone Foundation   ·   Instant Network Schools",
+        "مؤسسة فودافون   ·   ⁦Instant Network Schools⁩"
+      ]
+    },
+    {
+      "source": "https://www.unhcr.org/news/press-releases/unhcr-steadfast-refugee-protection-it-completes-review-operations-structures",
+      "anchor_text": [
+        "UNHCR   ·   Review of operations, 16 June 2025",
+        "مفوضية اللاجئين   ·   مراجعة العمليات، 16 حزيران 2025"
+      ]
+    },
+    {
+      "source": "https://www.unhcr.org/mx/sites/default/files/2026-06/unhcr-annual-results-report-2025-jordan.pdf",
+      "anchor_text": [
+        "UNHCR Jordan   ·   Annual Results Report 2025, sections 1.1 and 1.3, May 2026",
+        "مفوضية اللاجئين في الأردن   ·   تقرير نتائج عام 2025، أيار 2026"
+      ]
+    },
+    {
+      "source": "https://www.unhcr.org/jo/news/press-releases/european-union-support-strengthens-refugee-registration-and-protection-services",
+      "anchor_text": [
+        "UNHCR Jordan   ·   EU support for registration and protection services, 21 October 2026",
+        "مفوضية اللاجئين في الأردن   ·   دعم الاتحاد الأوروبي للتسجيل والحماية، 21 تشرين الأول 2026"
+      ]
+    },
+    {
+      "source": "https://openai.com/index/update-on-the-openai-foundation/",
+      "anchor_text": [
+        "OpenAI Foundation   ·   Update",
+        "مؤسسة ⁦OpenAI⁩   ·   بيان المؤسسة"
+      ]
+    },
+    {
+      "source": "https://openaifoundation.org/news/2026-people-first-ai-fund-grantees",
+      "anchor_text": [
+        "People-First AI Fund, 2026",
+        "⁦People-First AI Fund⁩، 2026"
+      ]
+    },
+    {
+      "source": "https://openaifoundation.org/news/introducing-frontier-for-all",
+      "anchor_text": [
+        "Frontier for All, 3 Dec 2026",
+        "⁦Frontier for All⁩، 3 كانون الأول 2026"
+      ]
+    },
+    {
+      "source": "https://www.anthropic.com/beneficial-deployments",
+      "anchor_text": [
+        "Anthropic   ·   Beneficial Deployments",
+        "⁦Anthropic⁩   ·   ⁦Beneficial Deployments⁩"
+      ]
+    },
+    {
+      "source": "https://www.anthropic.com/news/gates-foundation-partnership",
+      "anchor_text": [
+        "Partnership with the Gates Foundation",
+        "الشراكة مع مؤسسة غيتس"
+      ]
+    },
+    {
+      "source": "https://www.google.org/knowledge-skills-and-learning/",
+      "anchor_text": [
+        "Google.org   ·   AI Opportunity Funds",
+        "⁦Google.org⁩   ·   صناديق الفرص"
+      ]
+    },
+    {
+      "source": "https://blogs.microsoft.com/on-the-issues/2026/03/25/empowering-the-nonprofit-sector-to-meet-tomorrows-challenges/",
+      "anchor_text": [
+        "Microsoft Elevate, 25 March 2026",
+        "⁦Microsoft Elevate⁩، 25 آذار 2026"
+      ]
+    },
+    {
+      "source": "https://thedocs.worldbank.org/en/doc/fa60c0d7ec9c896c0f44eb7112b6f005-0280012023/original/Jordan-National-Aid-Fund-NAF-Cash-Transfer-Program-Fact-Sheet.pdf#page=1",
+      "anchor_text": [
+        "World Bank   ·   Jordan National Aid Fund, 2023",
+        "البنك الدولي   ·   صندوق المعونة الوطنية، 2023"
+      ]
+    },
+    {
+      "source": "https://www.hrw.org/report/2023/06/13/automated-neglect/how-world-banks-push-allocate-cash-assistance-using-algorithms",
+      "anchor_text": [
+        "Human Rights Watch, Automated Neglect, 2023",
+        "هيومن رايتس ووتش، 2023"
+      ]
+    },
+    {
+      "source": "https://www.generationunlimited.org/stories/creating-world-where-young-people-thrive",
+      "anchor_text": [
+        "My Generation Unlimited essay, 2021",
+        "مقالي في «جيل بلا حدود»، 2021"
+      ]
+    },
+    {
+      "source": "https://www.unicef.org/executiveboard/media/13416/file/2022_SRS-Item_4a-CPD-Statement-SSayyaleh-EN-2022.09.07.pdf",
+      "anchor_text": [
+        "My UNICEF Executive Board statement, 2022",
+        "كلمتي أمام المجلس التنفيذي لليونيسف، 2022"
+      ]
+    }
+  ],
+  "related_work": "Beyond-429-Manifesto.pdf",
+  "series": "Beyond 429 — Living Standard · v4",
+  "doi": "10.5281/zenodo.25578824",
+  "doi_status": "reserved by Zenodo — not yet registered",
+  "zenodo_record_url": null,
+  "github_url": "https://github.com/saddamsayyaleh/beyond-429/blob/main/field-studies/README.md",
+  "licence": {
+    "identifier": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "scope": "Original text © 2026 Saddam Sayyaleh, under CC BY 4.0. Credit the author, link to the source and licence, and indicate any changes. Third-party material, logos and trademarks are excluded. Reuse does not imply endorsement.",
+    "scope_ar": "حقوق النص الأصلي © 2026 صدام سياله، وفق رخصة نَسب المُصنَّف 4.0 دولي. اذكر اسم المؤلّف وأضف رابطَي المصدر والرخصة وبيّن ما عدّلته. لا يشمل الترخيص أعمال الغير أو الشعارات أو العلامات التجارية، ولا يعني إعادة الاستخدام تأييد المؤلّف."
+  },
+  "zenodo_draft_id": "25578824"
+}

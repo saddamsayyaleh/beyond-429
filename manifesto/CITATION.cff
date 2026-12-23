@@ -1,0 +1,24 @@
+cff-version: "1.2.0"
+message: "Please cite this bilingual work by Saddam Sayyaleh. يُرجى الاستشهاد بالعمل باسم صدام سياله."
+title: "Beyond 429: Field Evidence & Accountability Standard (429 → 200 HUMAN)"
+authors:
+  - given-names: "Saddam"
+    family-names: "Sayyaleh"
+version: "v4"
+date-released: "2026-12-23"
+url: "https://github.com/saddamsayyaleh/beyond-429/blob/main/manifesto/README.md"
+repository-code: "https://github.com/saddamsayyaleh/beyond-429"
+abstract: "Saddam Sayyaleh’s independent declaration on the choices in how systems are built and priced that ration access to learning, work and aid. It calls on AI companies and frontier labs, telecom operators, humanitarian agencies, NGOs, donors, public service providers and decision-makers to answer for who was stopped. 200 OK tells us a server handled a request. 200 HUMAN asks the only question that matters: could the person finish in time for it to matter, recover when the system failed, and reach a workable alternative?"
+keywords: ["Beyond 429", "200 HUMAN", "digital exclusion", "AI usage limits", "youth", "meaningful digital access", "ما بعد 429", "حدود الاستخدام", "تكافؤ الفرص"]
+license: "CC-BY-4.0"
+preferred-citation:
+  type: "report"
+  title: "Beyond 429: Field Evidence & Accountability Standard (429 → 200 HUMAN)"
+  authors:
+    - given-names: "Saddam"
+      family-names: "Sayyaleh"
+  version: "v4"
+  date-published: "2026-12-23"
+  url: "https://github.com/saddamsayyaleh/beyond-429/blob/main/manifesto/README.md"
+  languages: ["en", "ar"]
+  notes: "ما بعد 429: معيار الأدلة الميدانية والمساءلة (⁦429 → 200 HUMAN⁩) | Beyond 429 — Living Standard · v4 | Zenodo DOI reserved: 10.5281/zenodo.25578802 (not yet active). | Original text © 2026 Saddam Sayyaleh, under CC BY 4.0. Credit the author, link to the source and licence, and indicate any changes. Third-party material, logos and trademarks are excluded. Reuse does not imply endorsement."

@@ -1,0 +1,24 @@
+cff-version: "1.2.0"
+message: "Please cite this bilingual work by Saddam Sayyaleh. يُرجى الاستشهاد بالعمل باسم صدام سياله."
+title: "Beyond 429 — Field Observations and Sector Case Studies"
+authors:
+  - given-names: "Saddam"
+    family-names: "Sayyaleh"
+version: "v4"
+date-released: "2026-12-23"
+url: "https://github.com/saddamsayyaleh/beyond-429/blob/main/field-studies/README.md"
+repository-code: "https://github.com/saddamsayyaleh/beyond-429"
+abstract: "A firsthand account of learning, work and digital exclusion in Jordan alongside global industry research and four sector cases. Saddam Sayyaleh asks what happened when access failed, who could finish in time and who paid to try again. Published evidence and proposed changes are distinguished throughout."
+keywords: ["Beyond 429", "meaningful digital access", "AI adoption", "mobile affordability", "service continuity", "humanitarian funding", "Jordan", "ما بعد 429", "كلفة الاتصال", "استمرار الخدمة"]
+license: "CC-BY-4.0"
+preferred-citation:
+  type: "report"
+  title: "Beyond 429 — Field Observations and Sector Case Studies"
+  authors:
+    - given-names: "Saddam"
+      family-names: "Sayyaleh"
+  version: "v4"
+  date-published: "2026-12-23"
+  url: "https://github.com/saddamsayyaleh/beyond-429/blob/main/field-studies/README.md"
+  languages: ["en", "ar"]
+  notes: "ما بعد 429 — ملاحظات ميدانية ودراسات حالة في أربعة قطاعات | Beyond 429 — Living Standard · v4 | Zenodo DOI reserved: 10.5281/zenodo.25578824 (not yet active). | Original text © 2026 Saddam Sayyaleh, under CC BY 4.0. Credit the author, link to the source and licence, and indicate any changes. Third-party material, logos and trademarks are excluded. Reuse does not imply endorsement."
