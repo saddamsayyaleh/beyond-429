@@ -28,3 +28,10 @@ Separate citation files: [Manifesto](manifesto/CITATION.cff) · [Field study](fi
 Original text © 2026 Saddam Sayyaleh, under CC BY 4.0. Credit the author, link to the source and licence, and indicate any changes. Third-party material, logos and trademarks are excluded. Reuse does not imply endorsement. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 حقوق النص الأصلي © 2026 صدام سياله، وفق رخصة نَسب المُصنَّف 4.0 دولي. اذكر اسم المؤلّف وأضف رابطَي المصدر والرخصة وبيّن ما عدّلته. لا يشمل الترخيص أعمال الغير أو الشعارات أو العلامات التجارية، ولا يعني إعادة الاستخدام تأييد المؤلّف. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## Related work and author identity · أعمال مرتبطة وهوية المؤلف
+
+- [Saddam Sayyaleh — personal website](https://saddamsayyaleh.com/) · [الموقع الشخصي](https://saddamsayyaleh.com/ar/) · [ORCID 0009-0000-6665-374X](https://orcid.org/0009-0000-6665-374X)
+- [Beyond 429 — Living Standard · v4](https://github.com/saddamsayyaleh/beyond-429) · [ما بعد 429](https://saddamsayyaleh.com/ar/beyond-429/): digital inclusion, access to essential services and human-centred accountability.
+- [Human Accountable AI](https://github.com/saddamsayyaleh/human-accountable-ai): responsible AI governance and human-accountable workflows in international development.
+- [Applied AI Workflow Lab — public repository](https://github.com/saddamsayyaleh/saddamsayyaleh.github.io) · [The Impact Connector AI Lab](https://theimpactconnector.com/en/practice/ai-lab/) · [AI readiness assessment](https://theimpactconnector.com/en/practice/ai-lab/readiness/) · [تقييم الجاهزية](https://theimpactconnector.com/ar/practice/ai-lab/readiness/). The Impact Connector is a separate platform founded by Saddam Sayyaleh.
