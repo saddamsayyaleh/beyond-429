@@ -25,9 +25,14 @@ Separate citation files: [Manifesto](manifesto/CITATION.cff) · [Field study](fi
 
 ## Rights · حقوق الاستخدام
 
-Original text © 2026 Saddam Sayyaleh, under CC BY 4.0. Credit the author, link to the source and licence, and indicate any changes. Third-party material, logos and trademarks are excluded. Reuse does not imply endorsement. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+**Version 4 (23 December 2026).** The original English and Arabic text of both the Manifesto and the Field Studies remains under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), including any text reused in later editions. © 2026 Saddam Sayyaleh. Credit the author, link to the source and licence, and indicate any changes. Third-party material, logos and trademarks are excluded. Reuse does not imply endorsement.
 
-حقوق النص الأصلي © 2026 صدام سياله، وفق رخصة نَسب المُصنَّف 4.0 دولي. اذكر اسم المؤلّف وأضف رابطَي المصدر والرخصة وبيّن ما عدّلته. لا يشمل الترخيص أعمال الغير أو الشعارات أو العلامات التجارية، ولا يعني إعادة الاستخدام تأييد المؤلّف. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+**New original work.** Saddam Sayyaleh reserves all rights in new original work he adds to this repository after the [copyright notice](./LICENSE.md) takes effect, including new material in future editions. Existing licences and third-party rights remain in force.
+
+<div dir="rtl" lang="ar">
+<p><strong>الإصدار الرابع (23 كانون الأول 2026).</strong> يظلّ النص الأصلي لكلّ من «البيان» و«ملاحظات ميدانية ودراسات حالة في أربعة قطاعات» بالعربية والإنجليزية خاضعاً لرخصة <a href="https://creativecommons.org/licenses/by/4.0/" dir="ltr">CC BY 4.0</a>، بما في ذلك أيّ جزء منه يُعاد استخدامه في إصدارات لاحقة. حقوق النص الأصلي © 2026 صدام سياله. اذكر اسم المؤلّف وأضف رابطَي المصدر والرخصة وبيّن ما عدّلته. لا يشمل الترخيص أعمال الغير أو الشعارات أو العلامات التجارية، ولا يعني إعادة الاستخدام تأييد المؤلّف.</p>
+<p><strong>الأعمال الأصلية الجديدة.</strong> يحتفظ صدام سياله بجميع حقوقه في الأعمال الأصلية الجديدة التي يضيفها إلى هذا المستودع بعد سريان <a href="./LICENSE.md">إشعار حقوق النشر</a>، بما فيها المواد الجديدة في الإصدارات المقبلة. وتبقى التراخيص السابقة وحقوق الغير سارية.</p>
+</div>
 
 ## Related work and author identity · أعمال مرتبطة وهوية المؤلف
 
